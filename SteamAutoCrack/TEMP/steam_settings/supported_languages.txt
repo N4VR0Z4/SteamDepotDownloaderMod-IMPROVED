@@ -1,8 +1,0 @@
-english
-french
-german
-italian
-spanish
-schinese
-tchinese
-koreana
