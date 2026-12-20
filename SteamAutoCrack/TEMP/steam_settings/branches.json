@@ -1,0 +1,23 @@
+[
+  {
+    "name": "public",
+    "description": "",
+    "protected": false,
+    "build_id": 12934623,
+    "time_updated": 1702399024
+  },
+  {
+    "name": "beta",
+    "description": "Beta",
+    "protected": false,
+    "build_id": 5424799,
+    "time_updated": 1597789888
+  },
+  {
+    "name": "steam_legacy",
+    "description": "Pre-25th Anniversary Build",
+    "protected": false,
+    "build_id": 5424799,
+    "time_updated": 1700675258
+  }
+]
